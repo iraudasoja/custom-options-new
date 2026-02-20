@@ -1,2 +1,2 @@
 # custom-options-new
-WP plugin for custom options
+Simple key-value options manager. Drop-in replacement for Custom Options Plus.
