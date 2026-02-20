@@ -1,0 +1,15 @@
+{
+    "name": "iraudasoja/custom-options-new",
+    "description": "Simple key-value options manager. Drop-in replacement for Custom Options Plus.",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Ilkka Raudasoja",
+            "email": "ilkka@tuntura.fi"
+        }
+    ],
+    "require": {
+        "composer/installers": "^1.0 || ^2.0"
+    }
+}
