@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Custom Options New
  * Description: Simple key-value options manager. Drop-in replacement for Custom Options Plus.
- * Version: 1.0.0
+ * Version: 1.0.2
  * Author: Ilkka Raudasoja
  * Author URI: mailto:ilkka@tuntura.fi
  * License: GPL-2.0-or-later
